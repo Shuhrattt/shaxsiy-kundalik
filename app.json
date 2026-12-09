@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Shaxsiy kundalik",
+    "slug": "shaxsiy-kundalik",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F5F2",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "uz.shaxsiykundalik.app"
+    },
+    "android": {
+      "package": "uz.shaxsiykundalik.app",
+      "softwareKeyboardLayoutMode": "resize",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#EDE9FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Kundalikni Face ID orqali ochish uchun ruxsat bering."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
