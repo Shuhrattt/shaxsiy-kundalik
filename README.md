@@ -146,7 +146,20 @@ Build tugagach, EAS bergan havoladan APK faylni yuklab olish mumkin.
 
 ## Commit tarixi
 
-Loyihaning to'liq commit tarixini GitHub repozitoriyda ko'rish mumkin: <!-- repozitoriy havolasini shu yerga qo'ying -->
+Repozitoriy: **https://github.com/Shuhrattt/shaxsiy-kundalik**
+
+Loyiha qatlamma-qatlam commit qilingan. To'liq tarix: [commitlar ro'yxati](https://github.com/Shuhrattt/shaxsiy-kundalik/commits/main)
+
+| # | Commit |
+| --- | --- |
+| 1 | Loyiha sozlamalari: Expo SDK 58, bog'liqliklar va ikonkalar |
+| 2 | Mavzu, kayfiyatlar ro'yxati va yordamchi funksiyalar (sana, validatsiya, statistika) |
+| 3 | SQLite baza (migratsiya) va repository qatlami |
+| 4 | PIN-kod xavfsizligi: SHA-256 xesh, xato urinishlar cheklovi, avtomatik bloklash |
+| 5 | Qayta ishlatiladigan UI komponentlar (PinPad, MonthCalendar, MoodPicker...) |
+| 6 | Ekranlar va navigatsiya: qulf, bosh sahifa, kalendar, yozuvlar, statistika, sozlamalar |
+| 7 | README va skrinshotlar |
+| 8 | README: GitHub repozitoriy havolasi va commit tarixi |
 
 ## AI'dan foydalanish
 
